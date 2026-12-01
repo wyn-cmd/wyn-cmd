@@ -4,6 +4,8 @@
 def validate_input(val):
     if val is None:
         raise ValueError("Input cannot be None")
+    if not isinstance(val, int):
+        raise ValueError("Input must be an integer")
     return True
 
 
